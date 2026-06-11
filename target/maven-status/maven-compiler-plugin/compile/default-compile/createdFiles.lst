@@ -1,0 +1,17 @@
+com\powerups\powerups\listeners\FireBalmListener.class
+com\powerups\powerups\listeners\SphereCreatorListener$1.class
+com\powerups\powerups\listeners\FireBalmListener$2.class
+com\powerups\powerups\listeners\SpeedFeatherListener.class
+com\powerups\powerups\listeners\SphereCreatorListener$2.class
+com\powerups\powerups\commands\PowerUpsCommand.class
+com\powerups\powerups\listeners\DisableShardListener$1.class
+com\powerups\powerups\listeners\DisableShardListener.class
+com\powerups\powerups\listeners\StrengthRodListener$1.class
+com\powerups\powerups\PowerUps.class
+com\powerups\powerups\listeners\FreezeRodListener$1.class
+com\powerups\powerups\util\PowerUpItems.class
+com\powerups\powerups\listeners\RocketLauncherListener.class
+com\powerups\powerups\listeners\StrengthRodListener.class
+com\powerups\powerups\listeners\FireBalmListener$1.class
+com\powerups\powerups\listeners\SphereCreatorListener.class
+com\powerups\powerups\listeners\FreezeRodListener.class

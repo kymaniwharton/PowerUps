@@ -1,0 +1,20 @@
+name: PowerUps
+version: '1.0.0'
+main: com.powerups.powerups.PowerUps
+api-version: '1.21'
+description: Adds powerful item-based power-ups to your server!
+author: PowerUps
+
+commands:
+  powerups:
+    description: Get a PowerUp item
+    usage: /powerups <strengthrod|rocketlauncher|spherecreator>
+    permission: powerups.give
+
+permissions:
+  powerups.give:
+    description: Allows giving PowerUp items
+    default: op
+  powerups.use:
+    description: Allows using PowerUp items
+    default: true
