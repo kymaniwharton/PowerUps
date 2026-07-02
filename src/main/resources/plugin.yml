@@ -3,7 +3,7 @@ version: '${project.version}'
 main: com.powerups.powerups.PowerUps
 api-version: '1.21'
 description: Adds powerful item-based power-ups to your server!
-author: PowerUps
+author: Mctrrm
 
 commands:
   powerups:
